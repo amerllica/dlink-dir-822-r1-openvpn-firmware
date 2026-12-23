@@ -10,8 +10,15 @@
 !/SECURITY.md
 !/THIRD_PARTY.md
 
+!/build-env/
+!/build-env/.dockerignore
+!/build-env/Dockerfile
+!/build-env/tun.sh
+
 !/tests/
 !/tests/test_privacy.py
+!/tests/test_tun.py
 
 !/tools/
+!/tools/build_tun.py
 !/tools/check_staged.py
