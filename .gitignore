@@ -7,6 +7,7 @@
 !/CONTRIBUTING.md
 !/LICENSE
 !/Makefile
+!/README.md
 !/SECURITY.md
 !/THIRD_PARTY.md
 
@@ -22,7 +23,10 @@
 !/build-env/tun.sh
 
 !/docs/
+!/docs/BUILD.md
 !/docs/ENGLISH-UI.md
+!/docs/RECOVERY.md
+!/docs/ROADMAP.md
 
 !/tests/
 !/tests/audit.sh
