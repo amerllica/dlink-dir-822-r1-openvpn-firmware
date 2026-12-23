@@ -1,0 +1,17 @@
+*
+.idea
+.vscode
+.history
+
+!/.gitignore
+!/CONTRIBUTING.md
+!/LICENSE
+!/Makefile
+!/SECURITY.md
+!/THIRD_PARTY.md
+
+!/tests/
+!/tests/test_privacy.py
+
+!/tools/
+!/tools/check_staged.py
