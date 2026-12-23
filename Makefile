@@ -1,4 +1,4 @@
-.PHONY: test check builder tun stock test-audit
+.PHONY: test check builder tun stock test-audit profile measure
 
 test:
 	python3 -B -m unittest discover -s tests
@@ -18,3 +18,11 @@ stock:
 
 test-audit:
 	docker run --rm -i --platform linux/amd64 --network none --cap-drop ALL --entrypoint bash dir822-tun:bookworm < tests/audit.sh
+
+profile:
+	python3 -B tools/english_ui.py --sdk "$${SDK:?Set SDK to the vendor archive path}"
+
+measure:
+	docker run --rm --platform linux/amd64 --network none --cap-drop ALL --security-opt no-new-privileges \
+		--mount "type=bind,source=$${STOCK_IMAGE:?Set STOCK_IMAGE to the reference image path},target=/image.bin,readonly" \
+		--entrypoint bash dir822-tun:bookworm /usr/local/bin/measure.sh

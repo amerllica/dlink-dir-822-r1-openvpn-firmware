@@ -14,15 +14,21 @@
 !/build-env/.dockerignore
 !/build-env/Dockerfile
 !/build-env/audit.sh
+!/build-env/measure.sh
 !/build-env/tun.sh
+
+!/docs/
+!/docs/ENGLISH-UI.md
 
 !/tests/
 !/tests/audit.sh
 !/tests/test_image.py
+!/tests/test_language.py
 !/tests/test_privacy.py
 !/tests/test_tun.py
 
 !/tools/
 !/tools/build_tun.py
 !/tools/check_staged.py
+!/tools/english_ui.py
 !/tools/image.py

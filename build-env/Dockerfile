@@ -4,7 +4,7 @@ RUN dpkg -i /make.deb && rm /make.deb
 ADD --checksum=sha256:4f08e092c76e425295a498cd547dc9b8f6a595473f3020ab8c96309b29872636 https://deb.debian.org/debian/pool/main/l/lzo2/liblzo2-2_2.10-2_amd64.deb /lzo.deb
 ADD --checksum=sha256:3f96b16c9b985ea03cf70f90a05f4dc5c15039e845326f8f4293a3280fd0b2f4 https://deb.debian.org/debian/pool/main/s/squashfs-tools/squashfs-tools_4.5.1-1_amd64.deb /squashfs.deb
 RUN dpkg -i /lzo.deb /squashfs.deb && rm /lzo.deb /squashfs.deb
-COPY tun.sh audit.sh /usr/local/bin/
+COPY tun.sh audit.sh measure.sh /usr/local/bin/
 USER 1000:1000
 WORKDIR /tmp
 ENTRYPOINT ["bash", "/usr/local/bin/tun.sh"]
