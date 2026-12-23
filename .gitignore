@@ -10,6 +10,10 @@
 !/SECURITY.md
 !/THIRD_PARTY.md
 
+!/.github/
+!/.github/workflows/
+!/.github/workflows/ci.yml
+
 !/build-env/
 !/build-env/.dockerignore
 !/build-env/Dockerfile
