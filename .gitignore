@@ -13,12 +13,16 @@
 !/build-env/
 !/build-env/.dockerignore
 !/build-env/Dockerfile
+!/build-env/audit.sh
 !/build-env/tun.sh
 
 !/tests/
+!/tests/audit.sh
+!/tests/test_image.py
 !/tests/test_privacy.py
 !/tests/test_tun.py
 
 !/tools/
 !/tools/build_tun.py
 !/tools/check_staged.py
+!/tools/image.py
